@@ -5,5 +5,11 @@
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Steve.MainWindow"
         Title="Steve">
-    Welcome to Avalonia!
+    
+    <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *">
+        <StackPanel>
+            <Button>Home</Button>
+        </StackPanel>
+    </Grid>
+    
 </Window>

@@ -3,7 +3,9 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="Steve/App.axaml" value="Steve/Steve.csproj" />
         <entry key="Steve/MainWindow.axaml" value="Steve/Steve.csproj" />
+        <entry key="Steve/Styles/AppDefaultStyles.axaml" value="Steve/Steve.csproj" />
       </map>
     </option>
   </component>
