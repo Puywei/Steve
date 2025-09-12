@@ -2,14 +2,25 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:steve="clr-namespace:Steve"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Steve.MainWindow"
         Title="Steve">
-    
-    <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *">
+    <Grid>
         <StackPanel>
-            <Button>Home</Button>
+            <Button Click="Button_OnClick">Open File...</Button>
+            <TabControl x:DataType="steve:MainWindow" ItemsSource="{Binding TabEntries}" SelectedItem="{Binding SelectedTabStripItem}">
+                <TabControl.ItemTemplate>
+                    <DataTemplate x:DataType="steve:LogTabEntry">
+                        <TextBlock Text="{Binding Header}"/>
+                    </DataTemplate>
+                </TabControl.ItemTemplate>
+                <TabControl.ContentTemplate>
+                    <DataTemplate x:DataType="steve:LogTabEntry">
+                        <TextBlock Text="{Binding Text}"/>
+                    </DataTemplate>
+                </TabControl.ContentTemplate>
+            </TabControl>
         </StackPanel>
     </Grid>
-    
 </Window>
