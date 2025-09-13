@@ -1,5 +1,6 @@
 ﻿using Avalonia;
 using System;
+using Steve.UI;
 
 namespace Steve;
 
@@ -15,10 +16,10 @@ class Program
         
         BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);
     }
-
+    
     // Avalonia configuration, don't remove; also used by visual designer.
     public static AppBuilder BuildAvaloniaApp()
-        => AppBuilder.Configure<App>()
+        => AppBuilder.Configure<UIApplication>()
             .UsePlatformDetect()
             .WithInterFont()
             .LogToTrace();

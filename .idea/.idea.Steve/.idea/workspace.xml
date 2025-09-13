@@ -8,15 +8,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="209e9230-c8d4-4ef0-a84c-6f89ce19a58e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Steve/ExtensionFilter" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Steve/ExtensionHandler.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Steve/LogTabEntry.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Steve/Source/UI/ViewModels/MainWindowViewModel.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Steve/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Steve/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Steve/App.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/App.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Steve/App.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/App.axaml.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Steve/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/MainWindow.axaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Steve/MainWindow.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/MainWindow.axaml.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/App.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Source/UI/UIApplication.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/App.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Source/UI/UIApplication.axaml.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/MainWindow.axaml" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Source/UI/Views/MainWindow.axaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/MainWindow.axaml.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Source/UI/Views/MainWindow.axaml.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Steve/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/Steve.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Steve/Steve.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Steve/Styles/AppDefaultStyles.axaml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,19 +35,17 @@
     &quot;assignee&quot;: &quot;Puywei&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Puywei/Steve.git&quot;,
-    &quot;accountId&quot;: &quot;15168f39-f32e-4e9b-9b5f-b9ba8f4d1fcc&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Puywei/Steve.git",
+    "accountId": "39b4e1cd-1785-4a61-9c39-b5ffbbc26ff2"
   }
-}</component>
+}]]></component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/36767967084446d2a52b3cd3af0b2595106a00/64/11b5a863/Button.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/6ef8e7d549f6bfb5b9eafaaa0ff48d8cbfc564f32be26323b5f60e63aef4dd1/SafeFileHandle.Windows.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/dad9b0d97f2e9ef92a936a0ad1a16a060412cd1ecaee0cbd5714b64dfd89599/ThemeVariantTypeConverter.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/80462644bd1cc7e0b229dc4f5752b48c01cb67b46ae563b1b5078cc2556b98/AvaloniaXamlLoader.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Steve/ExtensionHandler.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Steve/LogTabEntry.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Steve/Styles/AppDefaultStyles.axaml" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Steve/Source/UI/ViewModels/MainWindowViewModel.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo">{
@@ -112,6 +110,7 @@
       <workItem from="1757701939848" duration="795000" />
       <workItem from="1757702762365" duration="74000" />
       <workItem from="1757702847488" duration="6868000" />
+      <workItem from="1757749428602" duration="2547000" />
     </task>
     <task id="LOCAL-00001" summary="initial commit">
       <option name="closed" value="true" />

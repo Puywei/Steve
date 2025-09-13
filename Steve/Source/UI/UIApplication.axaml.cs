@@ -1,10 +1,11 @@
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
+using Steve.UI.Views;
 
-namespace Steve;
+namespace Steve.UI;
 
-public partial class App : Application
+public partial class UIApplication : Application
 {
     public override void Initialize()
     {
